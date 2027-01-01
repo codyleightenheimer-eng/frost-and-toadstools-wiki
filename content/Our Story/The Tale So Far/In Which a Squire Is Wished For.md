@@ -27,9 +27,9 @@ She loaded them with ice-jewels, and gave them an amulet that could grant a wish
 
 Then came the wedding. They danced with the dead and dined with the frost, and it lasted no time at all.
 
-It is generally the other way about for everybody else. When they came out of the mound it was Haggryme, in the year 1090, and the Vague lay so thick upon the Wood that a body could lose its own feet. Toppsy's spookhound was waiting. It had been hunting for itself for a long while, and had grown rather good at it. Beside the door was a letter.
+It is generally the other way about for everybody else. When they came out of the mound, weeks upon weeks had gone by. It was Haggryme, in the year 1090, and the Vague lay so thick upon the Wood that a body could lose its own feet. Toppsy's spookhound was waiting. It had been hunting for itself for a long while, and had grown rather good at it. Beside the door was a letter.
 
-*I do not know what came over me,* it said. *And I do not know how I came to be a knight.* Sir Wimbold had fallen over dead. Blackeswell must have a knight, and so another had come from the Hall of Sleep with a sword, and tapped the brewer's squire upon both shoulders. He could not account for it. But if they could ever forgive him, would they come home?
+*I do not know what came over me,* it said. *And I do not know how I came to be a knight.* Sir Wimbold had fallen over dead. For a time Blackeswell had no knight at all. But it must have one, and so in the end another had come from the Hall of Sleep with a sword, and tapped the brewer's squire upon both shoulders. He could not account for it. But if they could ever forgive him, would they come home?
 
 They went at once, and they forgave him. They were named friends of Blackeswell, all three. In place of the hovel they were given a small manor, which smells only a little of pond.
 
