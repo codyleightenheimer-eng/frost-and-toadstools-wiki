@@ -23,13 +23,13 @@ Then the captain came up the stairs.
 
 He was seven feet tall, in a cloak of greasy fur, and his eyes were red and round and lit from within. He carried a great spiked club. He was very much awake.
 
-"He's mine," said Sir Sidley. And then, to the empty air: "O great and mighty Spriggle! I can feel that you are near!"
+"He's mine," said Sir Sidley. And then he and Toppsy together, to the empty air: "O great and mighty Spriggle! Cut his ankles!"
 
 Spriggle was nearer than anyone knew. It had taken off its clothes, so that nothing should give it away, and it was running. It leapt. It caught hold of the captain's club and tore it out of his fist, and slid away through the dirt, and flung it into the air.
 
 Sir Sidley saw the smoke swirl. He dropped his shield. He ran, and jumped, and caught the thing as it fell, and came down upon the captain with a weapon in each hand, one to each shoulder. They went in deep. The captain coughed blood, set his jaw, and heaved them both out again.
 
-Shade laid his cheek open. Boots, bruised and bleeding, finished the one with the ruined arm. Toppsy's bowstring snapped. Mr Swinney, who had been nursing a ball of white fire between his fingers for some time, at last remembered to throw it. "This is my bridge now, goat man!" cried Toppsy, though there was no bridge. Still the captain stood. He seized Sir Sidley by the head and tried to bite his face off.
+Shade laid his cheek open. Boots, bruised and bleeding, finished the one with the ruined arm. Toppsy's bowstring snapped. Mr Swinney, who had been nursing a ball of white fire between his fingers for some time, at last remembered to throw it. "This is my bridge now, goat man!" cried Boots, though there was no bridge. Still the captain stood. He seized Sir Sidley by the head and tried to bite his face off.
 
 "For the knighthood!" roared Sir Sidley, and struck. The blade slid off those greasy furs, and only half of it went in.
 
