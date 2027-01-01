@@ -1,0 +1,72 @@
+extends: default
+configuration:
+  pageTitle: Of Frost and Toadstools
+  baseUrl: codyleightenheimer-eng.github.io/frost-and-toadstools-wiki
+  analytics: null
+  # From the campaign style guide: the green and gold of the cover.
+  # "code" carries IM Fell Great Primer, the book's subtitle face; the wiki has no code.
+  theme:
+    fontOrigin: local   # files in quartz/static/fonts, loaded from custom.scss
+    typography:
+      title:
+        name: Berkshire Swash
+        weights: [400]
+      header:
+        name: Alegreya Sans
+        weights: [700, 800]
+      body:
+        name: PT Serif
+        weights: [400, 700]
+        includeItalic: true
+      code:
+        name: IM Fell Great Primer
+        weights: [400]
+        includeItalic: true
+    colors:
+      lightMode:
+        light: "#fdfbf4"
+        lightgray: "#e2d8b9"
+        gray: "#6e5420"
+        darkgray: "#1f1c12"
+        dark: "#1f1c12"
+        secondary: "#7a5a1e"
+        tertiary: "#3a4e35"
+        highlight: "#f3ecd8"
+        textHighlight: "#e8d5a199"
+      darkMode:
+        light: "#1e2619"
+        lightgray: "#46553d"
+        gray: "#c9bd94"
+        darkgray: "#ece5cb"
+        dark: "#ece5cb"
+        secondary: "#c9a24a"
+        tertiary: "#e8d5a1"
+        highlight: "#2c3826"
+        textHighlight: "#c9a24a55"
+plugins:
+  # Sidebar: same order as the home page (content/index.md). Pages missing from the
+  # list go to the end of their category, A to Z. Names are lowercase addresses.
+  - source: "@quartz-community/explorer"
+    enabled: true
+    options:
+      folderDefaultState: open
+      sortFn: |
+        (a, b) => {
+          const order = [
+            "our-story", "the-wood", "at-the-table",
+            "the-fellowship", "the-tale-so-far", "folk-we-have-met", "promises-and-puzzles",
+            "what-went-before", "in-which-a-toadstool-comes-running", "in-which-thirty-five-heads-are-best-left-alone",
+            "in-which-the-music-stops", "in-which-a-great-many-things-are-cut",
+            "places-we-have-been", "the-turning-year",
+            "house-rules", "useful-links",
+          ];
+          const rank = (n) => (order.indexOf(n.slugSegment.toLowerCase()) + 1) || order.length + 1;
+          return rank(a) - rank(b) || a.displayName.localeCompare(b.displayName, undefined, { numeric: true });
+        }
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/footer"
+    enabled: true
+    options:
+      links:
+        Dolmenwood by Necrotic Gnome: https://necroticgnome.com

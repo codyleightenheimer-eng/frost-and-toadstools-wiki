@@ -1,0 +1,200 @@
+@use "./variables.scss" as *;
+
+// The Dolmenwood books' layout in the green and gold of the campaign's cover. See the style guide.
+// Colours and fonts live in quartz.config.yaml; this file adds the shapes.
+@font-face { font-family: "Berkshire Swash"; src: url("./static/fonts/berkshire-swash-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Alegreya Sans"; src: url("./static/fonts/alegreya-sans-latin-800-normal.woff2") format("woff2"); font-weight: 700 800; font-style: normal; font-display: swap; }
+@font-face { font-family: "PT Serif"; src: url("./static/fonts/pt-serif-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "PT Serif"; src: url("./static/fonts/pt-serif-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "PT Serif"; src: url("./static/fonts/pt-serif-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "IM Fell Great Primer"; src: url("./static/fonts/im-fell-great-primer-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "IM Fell Great Primer"; src: url("./static/fonts/im-fell-great-primer-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; }
+
+:root {
+  --ft-title: #2f4a2e;
+  --ft-line: #b08f4a;
+  --ft-head: #7a5a1e;
+  --ft-accent: #3a4e35;
+  --ft-brown: #6e5420;
+  --ft-box: #f3ecd8;
+  --ft-fell: "IM Fell Great Primer", Georgia, serif;
+}
+:root[saved-theme="dark"] {
+  --ft-title: #e8d5a1;
+  --ft-accent: #e8d5a1;
+  --ft-line: #c9a24a;
+  --ft-head: #c9a24a;
+  --ft-brown: #c9a24a;
+  --ft-box: #2c3826;
+}
+
+p, li { line-height: 1.55; }
+
+// running head, as at the top of each page in the book
+main.center::before {
+  content: "Of Frost and Toadstools";
+  display: block;
+  margin-top: 1.4rem;
+  padding: 3px 0;
+  border-top: 1px solid var(--ft-line);
+  border-bottom: 1px solid var(--ft-line);
+  text-align: center;
+  font-family: var(--headerFont);
+  font-weight: 700;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ft-brown);
+}
+
+.page-title {
+  font-family: var(--titleFont);
+  font-weight: 400;
+  font-size: 1.75rem;
+  line-height: 1.1;
+  a { color: var(--ft-title) !important; }
+}
+
+.article-title, article h1 {
+  font-family: var(--titleFont);
+  font-weight: 400;
+  text-align: center;
+  color: var(--ft-title);
+  font-size: clamp(2.1rem, 6vw, 3.1rem);
+  line-height: 1.1;
+  margin: 1.4rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 4px double var(--ft-line);
+}
+.content-meta, .breadcrumb-container {
+  font-family: var(--ft-fell);
+  font-style: italic;
+  color: var(--ft-brown) !important;
+}
+.content-meta { text-align: center; }
+
+article h2 {
+  font-family: var(--headerFont);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: var(--ft-head);
+  margin-top: 2rem;
+  a { color: inherit !important; border: none; background: none; font-weight: inherit; }
+}
+article h3, article h4 {
+  font-family: var(--headerFont);
+  font-weight: 700;
+  color: var(--ft-brown);
+}
+// the line under a chapter title
+body[data-slug*="tale-so-far/" i] article .el-p:first-child > p > em:only-child {
+  display: block;
+  text-align: center;
+  font-family: var(--ft-fell);
+  font-size: 1.25rem;
+  color: var(--ft-brown);
+}
+// the line under a place name
+article .el-h2 + .el-p > p > em:only-child {
+  font-family: var(--ft-fell);
+  font-size: 1.15rem;
+  color: var(--ft-brown);
+}
+
+// red initial where a chapter begins
+body[data-slug*="tale-so-far/" i]:not([data-slug$="index" i]) article .el-p:nth-of-type(3) > p::first-letter {
+  font-family: var(--titleFont);
+  float: left;
+  font-size: 3.3em;
+  line-height: 0.82;
+  padding: 0.14em 0.14em 0.1em;
+  margin: 0.06em 0.12em 0 0;
+  background: #3a4e35;
+  color: #e8d5a1;
+}
+article img { display: block; width: 100%; }
+article img[src*="cover"] { width: min(100%, 26rem); margin: 0 auto; }
+
+a.internal {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 700;
+  &:hover { text-decoration: underline; }
+}
+article ul > li::marker, article ol > li::marker { color: var(--ft-line); }
+
+// people and place boxes
+article blockquote, .callout {
+  background: var(--ft-box);
+  border: 1px solid var(--ft-line);
+  border-radius: 0;
+  padding: 0.7rem 1rem;
+  margin: 1.1rem 0;
+}
+.callout {
+  .callout-title {
+    padding: 0;
+    --color: var(--ft-accent);
+    color: var(--ft-accent) !important;
+    font-family: var(--bodyFont);
+    font-size: 1.12rem;
+    font-weight: 700;
+    .callout-icon { display: none; }
+    p, .callout-title-inner, .callout-title-inner p { color: var(--ft-accent) !important; margin: 0; }
+  }
+  .callout-content p { margin: 0.35rem 0 0.1rem; }
+}
+
+.table-container > table {
+  border-collapse: collapse;
+  border-top: 1px solid var(--ft-line);
+  border-bottom: 1px solid var(--ft-line);
+  th {
+    font-family: var(--headerFont);
+    font-weight: 700;
+    color: var(--ft-brown);
+    border-bottom: 1px solid var(--ft-line);
+    text-align: left;
+  }
+  td { border: none; vertical-align: top; }
+  tbody tr:nth-child(odd) { background: var(--ft-box); }
+}
+
+// toadstool divider
+hr {
+  border: none;
+  height: 40px;
+  background: url("./static/divider.svg") center / 240px 40px no-repeat;
+}
+
+.search > .search-button, .search > .search-container > .search-space,
+.graph > .graph-outer, .global-graph-outer > .global-graph-container {
+  border-radius: 0;
+  border: 1px solid var(--ft-line);
+}
+.sidebar h3, .explorer .title-button h2, .toc-header h3, .backlinks > h3, .graph > h3 {
+  font-family: var(--headerFont);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  font-size: 1.15rem;
+  color: var(--ft-head);
+}
+.explorer .folder-container .folder-title { font-family: var(--bodyFont); font-weight: 700; color: var(--ft-brown); }
+.explorer a.active { color: var(--ft-accent); font-weight: 700; }
+
+footer {
+  font-family: var(--ft-fell);
+  opacity: 1;
+  &::before {
+    content: "A table's own notes for a game of Dolmenwood. Dolmenwood belongs to Necrotic Gnome; this wiki is made by players and is not official.";
+    display: block;
+    margin-bottom: 0.5rem;
+    font-style: italic;
+  }
+  ul li:nth-child(-n + 2) { display: none; }
+}
