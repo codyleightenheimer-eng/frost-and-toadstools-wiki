@@ -35,4 +35,4 @@ The toadstool's name, it turned out, was Spriggle.
 
 ---
 
-Before: [[What Went Before]] · Next: [[In Which Thirty-Five Heads Are Best Left Alone]]
+Before: [[In Which a Squire Is Wished For]] · Next: [[In Which Thirty-Five Heads Are Best Left Alone]]

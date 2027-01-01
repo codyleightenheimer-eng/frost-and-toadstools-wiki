@@ -33,10 +33,16 @@ Still and dark. Golden apples grow beside it, and Grey Mayble lives in it.
 
 *Home.*
 
-A small village. The Fellowship has a house here.
+A half-forgotten village beside a green and evil-smelling pool. The Fellowship has a small manor here, as friends of the village. It smells only a little of pond.
 
 ## The tomb of Sir Chyde
 
 *Where it began.*
 
-You have been in twice.
+A green mound with a door in it, among standing stones, and a crack inside that lets out upon a frozen lake in Fairy. You carried a ring through it.
+
+## Little Chinctory
+
+*On the way to the tomb.*
+
+A village that is not always called that. There are furs for sale, mosslings in the lane, and an inn called the Moggle's Gob.

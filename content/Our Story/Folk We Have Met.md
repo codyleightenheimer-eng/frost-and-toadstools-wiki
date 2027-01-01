@@ -11,7 +11,21 @@ publish: true
 ## In Blackeswell
 
 > [!folk] Paronax—Magician
-> A magician, newly met.
+> An old magician, first met in Little Chinctory, and lately come to Blackeswell for the fungus.
+
+> [!folk] Sir Wimbold Fishfop—Knight of House Guillefer
+> Owned the brewery, and dreamed of a princess. Has since fallen over dead.
+
+## Under the mound, and beyond it
+
+> [!folk] Princess Snowfall-at-Dusk—Lady of the Frost
+> Waited in a tower for a ring, and got it. Happily married to the late Sir Chyde.
+
+> [!folk] Sir Chyde—Hero, Deceased
+> Dead for a great while, and in love for all of it.
+
+> [!folk] The frost elf knights—Three Riders
+> Haughty. They found, to their own surprise, that they liked you.
 
 ## In the wild places
 
