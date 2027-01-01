@@ -9,7 +9,7 @@ publish: true
 
 They heard it before they saw it: drums and trumpets, and voices bawling in Gaffe, which is the goat-folk's tongue. Under all that there was something else. It was a thin, cold piping, and it did not belong to the party.
 
-The keep on the knoll had been a fine one once. Now it was mossy rubble and a tower that leaned. Icicles were carved along the walls, and Shade knew the pattern for frost elves' work, from the days when the Cold Prince ruled the Wood. Smoke rose from within. So did a smell of roasting.
+The keep on the knoll had been a fine one once. Now it was mossy rubble and a leaning tower. Icicles were carved along the walls, and Shade knew the pattern for frost elves' work, from the days when the Cold Prince ruled the Wood. Smoke rose within, and a smell of roasting.
 
 "Oh, a breggle party!" said Mr Swinney, and led the way in.
 
@@ -29,11 +29,11 @@ The crookhorn shoved it off. But one should never touch a crookhorn, and Spriggl
 
 "You do not want to be here when our captain wakes," said the crookhorns. Somebody offered them ice-jewels, a whole glittering handful, if Mr Swinney might only ask his questions. "Your jewels mean little to us," they said. "Leave, before you are our next meal."
 
-So the companions began to leave. They backed toward the arch, making agreeable noises.
+So the companions began to leave. "I respect you very much," Toppsy told them. "I'm going to leave."
 
 "Hi," whispered Spriggle, and ate its other glass mushroom.
 
-The crookhorns stared at the place where a toadstool had been. So did everyone else. And then a dagger appeared, all by itself, behind the hindmost of the four.
+The crookhorns stared at the place where a toadstool had been. "It's only done this once before," said Toppsy. And then a dagger appeared, all by itself, behind the hindmost of the four.
 
 ---
 

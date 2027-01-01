@@ -29,6 +29,8 @@ It was Shade who spoke for them, and she spoke beautifully. They knew nothing of
 
 "That," she said, "is where you are going."
 
+She looked Sir Sidley up and down. "My suggestion," she told Shade, "is that you lose the male."
+
 They thanked her. Mr Swinney pressed some papers on her. Then they left, in what would have been a dignified manner if it had been slower. Two of the witches went singing down the far side of the hill. The youngest stayed, leaning on her staff, to see them off.
 
 And so did Spriggle.
