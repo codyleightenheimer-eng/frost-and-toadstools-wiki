@@ -5,7 +5,7 @@ publish: true
 
 ## Promises
 
-- To find Grey Mayble's lost child.
+- To find Grey Mayble's lost children.
 - To bring Jymes Swinney to the chalice at Droomen Knoll.
 
 ## Puzzles

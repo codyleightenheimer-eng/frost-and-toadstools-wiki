@@ -55,7 +55,7 @@ plugins:
           const order = [
             "our-story", "the-wood", "at-the-table",
             "the-fellowship", "the-tale-so-far", "folk-we-have-met", "promises-and-puzzles",
-            "what-went-before", "in-which-a-toadstool-comes-running", "in-which-thirty-five-heads-are-best-left-alone",
+            "in-which-a-ring-is-sent-for", "in-which-a-squire-is-wished-for", "in-which-a-toadstool-comes-running", "in-which-thirty-five-heads-are-best-left-alone",
             "in-which-the-music-stops", "in-which-a-great-many-things-are-cut",
             "places-we-have-been", "the-turning-year",
             "house-rules", "useful-links",

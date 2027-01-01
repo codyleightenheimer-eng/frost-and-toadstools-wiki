@@ -30,7 +30,7 @@ publish: true
 ## In the wild places
 
 > [!folk] Grey Mayble—Drowned Woman
-> Haunts a black pool north of Blackeswell. One of her children has wandered off, and the Fellowship has promised to find it.
+> Haunts a black pool north of Blackeswell. Several of her children are lost, and the Fellowship has promised to find them.
 
 > [!folk] The dead of the stilt village—Whiskey Makers
 > Nervous, quiet and not breathing. They make whiskey.
